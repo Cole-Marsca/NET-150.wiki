@@ -1,1 +1,2 @@
-This is the NET-150 wiki!
+# Tech Journal 1
+In NET-150 we went over the basics and I got my github account reset up.
